@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_SyOS8PleEfCsMqnNHW-3vw" name="classeur1" dataPackage="_SyOS8fleEfCsMqnNHW-3vw" Server="Localhost 127.0.0.1" FilePath="C:/Users/USER/Desktop/pi-bi/Scouts/Scouts/Classeur1.xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="Feuil1" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" selectAllSheets="true" sheetList="Feuil1:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_SyOS8fleEfCsMqnNHW-3vw" name="default" dataManager="_SyOS8PleEfCsMqnNHW-3vw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_SyOS8vleEfCsMqnNHW-3vw" id="_BfXEAPleEfCsMqnNHW-3vw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_SyOS8_leEfCsMqnNHW-3vw" label="Date" length="29" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_SyOS9PleEfCsMqnNHW-3vw" label="Titre" length="37" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_SyOS9fleEfCsMqnNHW-3vw" label="Description" length="425" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

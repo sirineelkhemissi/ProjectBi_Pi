@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_b7hc8fliEfCsMqnNHW-3vw" name="Budgets_Type_Activite" dataPackage="_b7hc8vliEfCsMqnNHW-3vw" Server="Localhost 127.0.0.1" FilePath="C:/Users/USER/Desktop/pi-bi/Scouts/Scouts/Budgets par Type d'Activité.xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="Sheet1" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" selectAllSheets="true" sheetList="Sheet1:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_b7hc8vliEfCsMqnNHW-3vw" name="default" dataManager="_b7hc8fliEfCsMqnNHW-3vw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_b7hc8_liEfCsMqnNHW-3vw" id="_VQSUAPliEfCsMqnNHW-3vw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_b7hc9PliEfCsMqnNHW-3vw" label="Type_d_Activite" length="36" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_b7hc9fliEfCsMqnNHW-3vw" label="Saison_2023_2024" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_b7hc9vliEfCsMqnNHW-3vw" label="Saison_2024_2025" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_b7hc9_liEfCsMqnNHW-3vw" label="Saison_2025_2026" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

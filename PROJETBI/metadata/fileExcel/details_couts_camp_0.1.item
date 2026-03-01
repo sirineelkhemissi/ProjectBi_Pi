@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_EirOkflfEfCsMqnNHW-3vw" name="details_couts_camp" dataPackage="_EirOkvlfEfCsMqnNHW-3vw" Server="Localhost 127.0.0.1" FilePath="C:/Users/USER/Desktop/pi-bi/Scouts/Scouts/Détails des Coûts de Camp (Dinars).xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="Sheet1" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" selectAllSheets="true" sheetList="Sheet1:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+    <sheetColumns>F</sheetColumns>
+    <sheetColumns>G</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_EirOkvlfEfCsMqnNHW-3vw" name="default" dataManager="_EirOkflfEfCsMqnNHW-3vw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_EirOk_lfEfCsMqnNHW-3vw" id="_-VQqEPleEfCsMqnNHW-3vw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EirOlPlfEfCsMqnNHW-3vw" label="Camp" length="27" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EirOlflfEfCsMqnNHW-3vw" label="Transport" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EirOlvlfEfCsMqnNHW-3vw" label="Nourriture" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EirOl_lfEfCsMqnNHW-3vw" label="Equipement" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EirOmPlfEfCsMqnNHW-3vw" label="Sante_Securite" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EirOmflfEfCsMqnNHW-3vw" label="Organisation" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_EirOmvlfEfCsMqnNHW-3vw" label="Total" length="5" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

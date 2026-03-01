@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_lAh3kPo8EfCsMqnNHW-3vw" name="groupe_grombalia_yas" dataPackage="_lAh3kfo8EfCsMqnNHW-3vw" Server="Localhost 127.0.0.1" FilePath="C:/Users/USER/Desktop/pi-bi/Scouts/Scouts/قائمة الوحدات الخاصة بالفوج20252026/قائمة جهة نابل فوج قرمبالية المدينة وحدة الياسمين.xlsx" Encoding="UTF-8" SheetName="قائمة المشتركين" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" selectAllSheets="true" sheetList="قائمة المشتركين:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+    <sheetColumns>F</sheetColumns>
+    <sheetColumns>G</sheetColumns>
+    <sheetColumns>H</sheetColumns>
+    <sheetColumns>I</sheetColumns>
+    <sheetColumns>J</sheetColumns>
+    <sheetColumns>K</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_lAh3kfo8EfCsMqnNHW-3vw" name="default" dataManager="_lAh3kPo8EfCsMqnNHW-3vw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_lAjFsPo8EfCsMqnNHW-3vw" id="_7Q-QQPo7EfCsMqnNHW-3vw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFsfo8EfCsMqnNHW-3vw" label="id_A" length="11" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFsvo8EfCsMqnNHW-3vw" label="matricule" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFs_o8EfCsMqnNHW-3vw" label="prenom" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFtPo8EfCsMqnNHW-3vw" label="nom" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFtfo8EfCsMqnNHW-3vw" label="cin" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFtvo8EfCsMqnNHW-3vw" label="telephone" length="6" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFt_o8EfCsMqnNHW-3vw" label="date_naissance" length="29" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFuPo8EfCsMqnNHW-3vw" label="niveau" length="16" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFufo8EfCsMqnNHW-3vw" label="grade" length="17" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFuvo8EfCsMqnNHW-3vw" label="section" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_lAjFu_o8EfCsMqnNHW-3vw" label="sourcefile" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
